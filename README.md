@@ -1,10 +1,14 @@
-# UraiFlow Lite — Tamil-first Conversation-to-CRM agent
+﻿# UraiFlow Lite — Tamil-first Conversation-to-CRM agent
 
 **Live demo:** https://app-g4fx0dnqrcw1.appmedo.com
 **Event:** JarvisLabs × Tamilpreneur Buildathon, Chennai, 29 Nov 2026
 **Team:** AT Team (Omshakti)
 
 > "Every missed call is a lost sale."
+
+![UraiFlow Lite demo](demo/uraiflow-lite_demo_v001_20261129_1310.gif)
+
+Full documentation: [docs/ufl-lite_claude_solution-doc_v001_20261129_1310.md](docs/ufl-lite_claude_solution-doc_v001_20261129_1310.md)
 
 ## Problem
 Tamil Nadu SMEs (textile shops, caterers, CA offices, small BPOs) get leads on calls, WhatsApp voice/text and visiting cards, mostly in Tamil or Tanglish. Almost none of it reaches a CRM. Staff spend about 10 minutes per lead retyping, and hot leads are lost.
@@ -35,3 +39,4 @@ Multi-tenant SaaS: every SME is a tenant. Pay-per-token open models keep cost pe
 ## Built with
 Prompt-to-app build on MeDo, orchestrated by Claude. Part of the UraiFlow platform.
 See `docs/` for the pitch and the 3-minute demo script.
+
