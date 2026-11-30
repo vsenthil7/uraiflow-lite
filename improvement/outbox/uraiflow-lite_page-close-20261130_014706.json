@@ -1,0 +1,15 @@
+{
+ "schema": "gtp-miss v001",
+ "repo": "uraiflow-lite",
+ "turn": "page",
+ "ai": "claude",
+ "written": "2026-11-30T01:47:06.982017+00:00",
+ "command": "gtp_page_close v008-scoped-amb011",
+ "record": "docs/status/page-close\\gpil_claude_page-close_ufl-lite-001-20261129-build-jarvislabs-b_20261130_014706.md",
+ "fails": [
+  {
+   "check": "Q3",
+   "found": "page: git hooks are not installed in this clone (no C:/Users/v_sen/develop/hackathon/uraiflow-lite\\.git/hooks\\pre-push)"
+  }
+ ]
+}
