@@ -1,0 +1,5 @@
+#!/bin/sh
+# Git Turn Protocol v1.18 commit-msg hook - installed by gtp_hook-install_v1.18 (do not edit; a change is a new GTP version)
+root="$(git rev-parse --show-toplevel)"
+for py in python python3 py; do command -v "$py" >/dev/null 2>&1 && break; done
+exec "$py" -X utf8 "$root/protocol/git-turn/scripts/v1.18/gtp_commit-msg_v1.18_20261122_1122.py" "$@"
